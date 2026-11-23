@@ -8,35 +8,29 @@ FontLab publishes documentation, extensions, fonts and supporting code on
 GitHub, in the [fontlabcom](https://github.com/fontlabcom) organization.
 This site lists them in one place.
 
-<div class="fltheme-components fl-projects">
-  <article class="du-card du-card-border">
-    <div class="du-card-body">
-      <h2 class="du-card-title">Python API documentation</h2>
-      <p>Reference for the FontLab Python API, including the FontLab 7 API and the PythonQt bindings.</p>
-      <div class="du-card-actions">
-        <a class="btn" href="https://code.fontlab.com/fontlab-python-docs/">Docs</a>
-        <a class="btn" data-variant="outline" href="https://github.com/fontlabcom/fontlab-python-docs">Source</a>
-      </div>
+<div class="grid fl-projects">
+  <article class="card">
+    <h2>Python API documentation</h2>
+    <p>Reference for the FontLab Python API, including the FontLab 7 API and the PythonQt bindings.</p>
+    <div class="fl-project-actions">
+      <a class="md-button md-button--primary" href="https://code.fontlab.com/fontlab-python-docs/">Docs</a>
+      <a class="md-button" href="https://github.com/fontlabcom/fontlab-python-docs">Source</a>
     </div>
   </article>
-  <article class="du-card du-card-border">
-    <div class="du-card-body">
-      <h2 class="du-card-title">Extend FontLab</h2>
-      <p>Extensions, scripts, plugins and templates for the FontLab font editor.</p>
-      <div class="du-card-actions">
-        <a class="btn" href="https://extend.fontlab.com/">Website</a>
-        <a class="btn" data-variant="outline" href="https://github.com/fontlabcom/extend-fontlab">Source</a>
-      </div>
+  <article class="card">
+    <h2>Extend FontLab</h2>
+    <p>Extensions, scripts, plugins and templates for the FontLab font editor.</p>
+    <div class="fl-project-actions">
+      <a class="md-button md-button--primary" href="https://extend.fontlab.com/">Website</a>
+      <a class="md-button" href="https://github.com/fontlabcom/extend-fontlab">Source</a>
     </div>
   </article>
-  <article class="du-card du-card-border">
-    <div class="du-card-body">
-      <h2 class="du-card-title">GetGo Fonts</h2>
-      <p>Font files in FontLab VFJ format to start your own font projects. Licensed under CC-0, Apache or OFL.</p>
-      <div class="du-card-actions">
-        <a class="btn" href="https://code.fontlab.com/getgo-fonts/">Website</a>
-        <a class="btn" data-variant="outline" href="https://github.com/fontlabcom/getgo-fonts">Source</a>
-      </div>
+  <article class="card">
+    <h2>GetGo Fonts</h2>
+    <p>Font files in FontLab VFJ format to start your own font projects. Licensed under CC-0, Apache or OFL.</p>
+    <div class="fl-project-actions">
+      <a class="md-button md-button--primary" href="https://code.fontlab.com/getgo-fonts/">Website</a>
+      <a class="md-button" href="https://github.com/fontlabcom/getgo-fonts">Source</a>
     </div>
   </article>
 </div>

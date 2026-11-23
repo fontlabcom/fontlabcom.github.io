@@ -10,12 +10,11 @@ public repositories, documentation and resources in the
 
 ## Build
 
-Run `./build.sh` with [uv](https://docs.astral.sh/uv/) installed. ProperDocs and
-MaterialX build the Markdown in `src_docs/md/` into `docs/` (config:
-`src_docs/mkdocs.yml`). GitHub Pages publishes `docs/` from the `main` branch.
-The shared [FontLab theme 2026](https://i.fontlab.com/fltheme26/) loads from
-`https://i.fontlab.com/fltheme26/1.0.0/`. Edit the sources, rebuild, and commit
-both; `docs/` is generated output.
+Run `./build.sh` with [uv](https://docs.astral.sh/uv/) installed. The script
+runs a strict ProperDocs build using `src_docs/mkdocs.yml`. The fly-january
+0.1.1 theme supplies the FontLab menu and footer. Edit the Markdown in
+`src_docs/md/` and rebuild. GitHub Pages publishes the generated `docs/`
+directory from the `main` branch.
 
 ## Domain
 

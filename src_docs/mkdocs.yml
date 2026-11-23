@@ -10,8 +10,7 @@ site_dir: ../docs
 use_directory_urls: true
 copyright: Copyright &copy; FontLab Ltd.
 theme:
-  name: materialx
-  custom_dir: overrides
+  name: fly-january
   features:
     - navigation.tabs
     - navigation.top
@@ -20,19 +19,16 @@ theme:
     - content.code.copy
   palette:
     - scheme: default
-      primary: black
-      accent: red
       toggle:
         icon: material/brightness-7
         name: Switch to dark mode
     - scheme: slate
-      primary: black
-      accent: red
       toggle:
         icon: material/brightness-4
         name: Switch to light mode
 plugins:
   - search
+  - fly
 markdown_extensions:
   - attr_list
   - md_in_html
@@ -55,10 +51,12 @@ nav:
   - Home: index.md
   - Projects: projects.md
   - About: about.md
+extra:
+  fly:
+    chrome: fontlab
+    chrome_options:
+      site-label: FontLab Code
+    hue: cherry
+    links: accent
 extra_css:
-  - https://i.fontlab.com/fltheme26/1.0.0/components.css
-  - https://i.fontlab.com/fltheme26/1.0.0/theme.css
   - css/site.css
-extra_javascript:
-  - https://i.fontlab.com/fltheme26/1.0.0/basecoat.js
-  - https://i.fontlab.com/fltheme26/1.0.0/theme.js

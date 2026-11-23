@@ -13,10 +13,10 @@ organization that have no domain of their own appear under it, for example
 
 The source lives in
 [fontlabcom/fontlabcom.github.io](https://github.com/fontlabcom/fontlabcom.github.io).
-[ProperDocs](https://pypi.org/project/properdocs/) and the MaterialX theme
-build the Markdown in `src_docs/md/` into `docs/`, which GitHub Pages publishes.
-The [FontLab theme 2026](https://i.fontlab.com/fltheme26/) supplies the global
-menu, footer, colours and components.
+[ProperDocs](https://pypi.org/project/properdocs/) builds the Markdown in
+`src_docs/md/` into `docs/`, which GitHub Pages publishes. The
+[fly-january theme](https://pypi.org/project/fly-january/) supplies the
+FontLab menu and footer.
 
 To change a page, edit its Markdown file, then run:
 
