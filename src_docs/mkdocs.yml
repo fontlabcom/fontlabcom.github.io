@@ -10,7 +10,7 @@ site_dir: ../docs
 use_directory_urls: true
 copyright: Copyright &copy; FontLab Ltd.
 theme:
-  name: fly-january
+  name: fly-january-remote
   features:
     - navigation.tabs
     - navigation.top

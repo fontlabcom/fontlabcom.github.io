@@ -12,7 +12,7 @@ public repositories, documentation and resources in the
 
 Run `./build.sh` with [uv](https://docs.astral.sh/uv/) installed. The script
 runs a strict ProperDocs build using `src_docs/mkdocs.yml`. The build uses
-fly-january 0.3.0 or later for the FontLab menu and footer. Edit the Markdown in
+fly-january 0.4.0 or later (remote theme assets) for the FontLab menu and footer. Edit the Markdown in
 `src_docs/md/` and rebuild. GitHub Pages publishes the generated `docs/`
 directory from the `main` branch.
 
